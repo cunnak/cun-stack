@@ -1,7 +1,7 @@
 {
   "name": "cun-stack",
   "displayName": "Cun Stack",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Cun's curated engineering workflow plugin: phase-gated alignment, AGY/DSH routing, real-artifact verification, root-cause debugging, UI governance, and anti-bloat hygiene.",
   "author": {
     "name": "cunnak",

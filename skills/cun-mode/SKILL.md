@@ -27,7 +27,7 @@ Operational workflow for Cun's working habits. Global rules in `~/.gemini/AGENTS
 
 ## 2. Alignment and phase boundaries
 
-- Separate design alignment from execution. Use concise numbered/lettered questions (`grill` / `ask_question`) to settle tradeoffs before coding; for major or high-risk architecture/product plans, optionally stress-test load-bearing assumptions with `strategy-red-team` (`cun-stack:strategy-red-team`) before locking, or use `reframe` when problem framing is murky.
+- Separate design alignment from execution. Use concise numbered/lettered questions (`grill` / `ask_question`) to settle tradeoffs before coding; for major or high-risk architecture/product plans, optionally stress-test load-bearing assumptions with `strategy-red-team` (`cun-stack:strategy-red-team`) before locking. Automatically invoke `reframe` (`cun-stack:reframe`) when problem framing or terminology is murky, and automatically invoke `sharpen` (`cun-stack:sharpen`) when goals are clear but the prompt is shallow before running an AGY PoC or dispatching a DSH kickoff brief.
 - For multi-batch or cross-session builds, write a clean execution plan with `writing-plans` (`cun-stack:writing-plans`).
 - For UI, layout, or visual choices, apply `ui-ux-governance` (`cun-stack:ui-ux-governance`) and provide concrete previews or sample renderings alongside descriptions; never force selection from abstract text alone.
 - Constrain scope explicitly (target platform, entry points, exposed controls) instead of adding broad fallbacks or cluttered controls.
@@ -46,7 +46,7 @@ Operational workflow for Cun's working habits. Global rules in `~/.gemini/AGENTS
 
 - For bugs, flaky tests, or recurring failures, apply `systematic-debugging` (`cun-stack:systematic-debugging`) to trace root cause to its canonical owner before editing.
 - Never claim completion from builds, typechecks, or static inspection alone. Prove behavior with executed E2E/Playwright loops, PoC scripts, or rendered artifact checks.
-- Verify deliverables in their real runtime or final deliverable form (e.g., packaged app, rendered output, or running entry point), not only repo source files.
+- Verify deliverables in their real runtime or final deliverable form (e.g., packaged app, rendered output, or running entry point), not only repo source files; check `<repo>/.agents/skills/verify-*/` first when present, and use `create-verification-skill` / `maintain-verification-skill` for long-lived stateful projects.
 - Use `interrogate` (`cun-stack:interrogate`) to stress-test contested diffs (keeping only run-proven findings), or `arena` (`cun-stack:arena`) when comparing multiple implementation approaches.
 - Strip AI-flavored boilerplate, redundant annotations, and cluttered controls from UIs and prose (`de-slop`, `humanizer-zh`); prefer progressive disclosure and collapsible hierarchy over flat button walls.
 

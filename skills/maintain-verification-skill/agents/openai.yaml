@@ -1,0 +1,3 @@
+# Keep implicit model invocation disabled across Codex/multi-harness loaders.
+policy:
+  allow_implicit_invocation: false

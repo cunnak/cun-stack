@@ -1,7 +1,6 @@
 ---
 name: reframe
-description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
-disable-model-invocation: true
+description: "Auto-trigger when the user describes a system, architecture, or engineering problem in vague or layman terms that could map to multiple technical paradigms, or asks for the right framing before designing. Skip for well-defined tasks, simple Q&A, or routine edits. Also supports /reframe."
 ---
 
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.

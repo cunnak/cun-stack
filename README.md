@@ -1,8 +1,8 @@
 # Cun Stack
 
-An Antigravity plugin bundling 16 curated engineering workflow skills: phase-gated alignment, cross-harness routing (AGY / DSH), runnable verification, root-cause debugging, UI/UX governance, and anti-bloat hygiene.
+An Antigravity plugin bundling 19 curated engineering workflow skills: phase-gated alignment, cross-harness routing (AGY / DSH), runnable verification, root-cause debugging, UI/UX governance, and anti-bloat hygiene.
 
-## Included Skills (16)
+## Included Skills (19)
 
 ### Workflow & Planning
 - `cun-mode` — End-to-end engineering posture: read-only scouting, phase boundaries, AGY/DSH delegation, real-runtime verification, and staged commits.
@@ -13,6 +13,7 @@ An Antigravity plugin bundling 16 curated engineering workflow skills: phase-gat
 ### Alignment, Framing & Red-Teaming
 - `in-your-own-words` — Restate goals and the underlying problem before acting.
 - `reframe` — Borrow precise terminology from neighboring fields and rewrite problem framing.
+- `sharpen` — Upgrade a clear-goal prompt to expert depth (first-hand sources, tools, external checks) for AGY PoC or DSH kickoff briefs.
 - `strategy-red-team` — Steelman and attack load-bearing assumptions in a PRD, roadmap, or strategy; rank failure modes and kill criteria.
 - `arena` — Spawn parallel heterogeneous candidates against a shared rubric, pick a base, graft winners' strengths, and verify.
 
@@ -22,6 +23,8 @@ An Antigravity plugin bundling 16 curated engineering workflow skills: phase-gat
 - `interrogate` — Multi-model adversarial review where only findings proven by an executed command or repro survive.
 - `receiving-code-review` — Technical verification and pushback rules when processing review feedback without performative agreement.
 - `why` — Answer design rationale, regressions, and thresholds from commit/PR history rather than guessing from code.
+- `create-verification-skill` — Generate a project-local `.agents/skills/verify-<app>/` E2E verification skill and feature map for long-lived repos.
+- `maintain-verification-skill` — Keep a project-local verification skill and feature map aligned via parallel source checks and a live pass.
 
 ### Rule & Prose Hygiene
 - `correct` — Encode recurring agent mistakes into architecture, types, lints, or tests rather than repeating prose reminders.
@@ -44,7 +47,7 @@ On Windows PowerShell:
 git clone https://github.com/cunnak/cun-stack.git "$env:USERPROFILE\.gemini\config\plugins\cun-stack"
 ```
 
-Or download `cun-stack-v1.0.0.zip` from [Releases](https://github.com/cunnak/cun-stack/releases) and extract it to `~/.gemini/config/plugins/cun-stack/`.
+Or download `cun-stack-v1.1.0.zip` from [Releases](https://github.com/cunnak/cun-stack/releases) and extract it to `~/.gemini/config/plugins/cun-stack/`.
 
 ## License
 
