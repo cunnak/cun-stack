@@ -14,7 +14,7 @@ Every candidate gets the same prompt, so the prompt is the contract.
 
 1. State the artifact each candidate is producing.
 2. Derive the rubric, 3-6 concrete gradeable criteria for what success looks like on *this* task. It is the picker's tool in Phase D. Candidates only see the task.
-3. Pick the runners per `~/.agents/team.md`: in Antigravity use `invoke_subagent` tiers (`inherit` / `pro` / `flash`); for cross-vendor candidates or blind judging, pair Antigravity with DSH models (`trae-cn/deepseek-v4.1-flash-max` and `trae-cn/minimax-m4`). Keep at least two independent runners.
+3. Pick the runners per `~/.agents/team.md`: in Antigravity use `invoke_subagent` tiers (`inherit` / `pro` / `flash`); for cross-vendor candidates or blind judging, pair Antigravity with DSH models (`trae-cn/deepseek-v4.1-flash-max` and `trae-cn/kimi-k3.2-flash-max`, backup `trae-cn/minimax-m4-max`). Keep at least two independent runners.
 4. Give each candidate its own isolated output location (a git worktree where possible, otherwise `/tmp/arena-<slug>/candidate-<n>/`) so concurrent actors never share mutable state.
 
 ## Phase B: Fan out
@@ -25,7 +25,7 @@ If a candidate produces no output, proceed with N-1 and note the dropout.
 
 ## Phase C: Cross-judge
 
-After all Phase B candidates complete, spawn one readonly judge from a different model family than the parent/candidates when available (per `~/.agents/team.md`; e.g., AGY parent vs. DSH `minimax-m4` / `deepseek`). If a second vendor is unavailable in the current harness, use a fresh isolated `pro` or `inherit` subagent and note that cross-vendor checking did not run. While you read in Phase D, the judge scores each candidate, by path label, on each rubric criterion and recommends a base.
+After all Phase B candidates complete, spawn one readonly judge from a different model family than the parent/candidates when available (per `~/.agents/team.md`; e.g., AGY parent vs. DSH `kimi-k3.2-flash-max` / `minimax-m4-max` / `deepseek`). If a second vendor is unavailable in the current harness, use a fresh isolated `pro` or `inherit` subagent and note that cross-vendor checking did not run. While you read in Phase D, the judge scores each candidate, by path label, on each rubric criterion and recommends a base.
 
 ## Phase D: Pick a base
 
